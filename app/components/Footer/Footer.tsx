@@ -81,25 +81,27 @@ const Footer = () => {
             © NAVADAV. Todos los derechos reservados.
           </p>
 
-          <div className="flex items-center justify-center gap-4">
-            {footerSocialLinks.map((link) => (
-              <a
-                key={link.title}
-                href={link.link}
-                target={"_blank"}
-                rel={"noreferrer"}
-              >
-                <Image
-                  src={getAssetPath(
-                    `/icons/social/${link.title.toLowerCase()}.svg`
-                  )}
-                  alt={link.title}
-                  width={20}
-                  height={20}
-                />
-              </a>
-            ))}
-          </div>
+          {footerSocialLinks.length > 0 && (
+            <div className="flex items-center justify-center gap-4">
+              {footerSocialLinks.map((link) => (
+                <a
+                  key={link.title}
+                  href={link.link}
+                  target={"_blank"}
+                  rel={"noreferrer"}
+                >
+                  <Image
+                    src={getAssetPath(
+                      `/icons/social/${link.title.toLowerCase()}.svg`
+                    )}
+                    alt={link.title}
+                    width={20}
+                    height={20}
+                  />
+                </a>
+              ))}
+            </div>
+          )}
         </div>
       </div>
     </footer>

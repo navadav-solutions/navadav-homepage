@@ -7,7 +7,6 @@ import ConversemosButton from "../components/AgendaButton/AgendaButton";
 import { aboutData, workLinesData, whyNavadavData } from "../data/aboutData";
 import { getAssetPath } from "../utils/assets";
 import CardStepByStep from "../components/CardStepByStep/CardStepByStep";
-import BrandList from "../components/BrandList/BrandList";
 
 const AboutUs = () => {
   return (
@@ -68,20 +67,6 @@ const AboutUs = () => {
           />
         </section>
       ))}
-
-      <section className="w-[80%] mx-auto py-16 text-center flex flex-col justify-center items-center">
-        <h2 className="text-[32px] lg:text-[48px] font-semibold text-gray-800 mb-6">
-          Marcas que confian en nosotros:
-        </h2>
-      </section>
-
-      <div className="w-[80%] mx-auto">
-        <BrandList />
-      </div>
-
-      <section className="w-[80%] mx-auto py-16 pb-15 text-center flex flex-col justify-center items-center">
-
-      </section>
 
       <section className="w-[90%] mx-auto flex flex-col lg:flex-row  gap-10 justify-between items-start">
         <div className="w-full max-w-[540px] h-[636px] mx-auto rounded-[62px] relative">

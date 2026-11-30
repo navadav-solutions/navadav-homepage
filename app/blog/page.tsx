@@ -34,13 +34,15 @@ export default function Blog() {
               October 8, 2018 <span className="text-[#C8B5C6] px-2 py-1 rounded-[4px]">|</span> Ilya Goncharov <span className="text-[#C8B5C6] px-2 py-1 rounded-[4px]">|</span> News
             </p>
 
-            <div className="flex items-center justify-center text-center gap-4">
-              {blogSocialLinks.map((link) => (
-                <a key={link.id} href={link.link} target={"_blank"} rel={"noreferrer"}>
-                  <Image src={link.icon} alt={link.title} width={32} height={32} />
-                </a>
-              ))}
-            </div>
+            {blogSocialLinks.length > 0 && (
+              <div className="flex items-center justify-center text-center gap-4">
+                {blogSocialLinks.map((link) => (
+                  <a key={link.id} href={link.link} target={"_blank"} rel={"noreferrer"}>
+                    <Image src={link.icon} alt={link.title} width={32} height={32} />
+                  </a>
+                ))}
+              </div>
+            )}
           </div>
         </div>
       </section>

@@ -4,60 +4,60 @@ import { getAssetPath } from "@/app/utils/assets";
 const listServicesDevelopment: ListServices[] = [
   {
     title: "Aplicaciones a la Medida",
-    link: "https://www.google.com",
+    link: "/servicios/soluciones-a-medida/",
   },
   {
     title: "Integraciones y APIs Empresariales",
-    link: "https://www.google.com",
+    link: "/servicios/soluciones-a-medida/",
   },
   {
     title: "Modernización y Refactorización de Sistemas",
-    link: "https://www.google.com",
+    link: "/servicios/soluciones-a-medida/",
   },
 ];
 
 const listServicesBusinessIntelligence: ListServices[] = [
   {
     title: "Modelamiento de Datos y Dashboards Gerenciales",
-    link: "https://www.google.com",
+    link: "/servicios/inteligencia-negocios/",
   },
   {
     title: "Consultoría Microsoft 365 y Automatización Empresarial",
-    link: "https://www.google.com",
+    link: "/servicios/inteligencia-negocios/",
   },
   {
     title: "Transformación Digital y Metodologías Ágiles",
-    link: "https://www.google.com",
+    link: "/servicios/inteligencia-negocios/",
   },
 ];
 
 const listServicesUxUi: ListServices[] = [
   {
     title: "Diseño UX/UI",
-    link: "https://www.google.com",
+    link: "/servicios/diseno/",
   },
   {
     title: "Identidad Visual y Sitios Web Corporativos",
-    link: "https://www.google.com",
+    link: "/servicios/diseno/",
   },
   {
     title: "Optimización de Experiencia Digital",
-    link: "https://www.google.com",
+    link: "/servicios/diseno/",
   },
 ];
 
 const listServicesAutomation: ListServices[] = [
   {
     title: "Automatización de Procesos",
-    link: "https://www.google.com",
+    link: "/servicios/automatizacion-ai/",
   },
   {
     title: "Agentes Inteligentes Empresariales",
-    link: "https://www.google.com",
+    link: "/servicios/automatizacion-ai/",
   },
   {
     title: "Flujos Inteligentes de Negocio",
-    link: "https://www.google.com",
+    link: "/servicios/automatizacion-ai/",
   },
 ];
 

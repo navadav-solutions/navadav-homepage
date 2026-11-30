@@ -9,7 +9,7 @@ import PhoneInput from "react-phone-input-2";
 import "react-phone-input-2/lib/style.css";
 
 const ContactForm = () => {
-  const [state, handleSubmit] = useForm(process.env.NEXT_PUBLIC_FORM || "");
+  const [state, handleSubmit] = useForm(process.env.NEXT_PUBLIC_FORM || "mjgkqqno");
   const [phone, setPhone] = useState("");
 
   if (state.succeeded) {
@@ -189,7 +189,7 @@ const ContactForm = () => {
                   <p className="text-[18px] font-medium lg:font-normal text-[#2A1A45] lg:text-gray-500 lg:w-[60%] w-full text-left">
                     Al enviar este formulario confirmo que he leído y acepto la{" "}
                     <Link
-                      href="/politica-de-privacidad"
+                      href="/privacy-policy/"
                       className="underline font-semibold text-[#0743D7]"
                     >
                       Política de Privacidad

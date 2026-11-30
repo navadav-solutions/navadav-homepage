@@ -32,7 +32,7 @@ const CustomerHero = () => {
         <div className="flex flex-col lg:flex-row gap-10 w-full bg-[#F1F2F9] mx-auto rounded-[24px] lg:p-[64px] p-[24px] relative overflow-hidden">
           <div
             key={currentCustomer.id}
-            className="flex flex-col lg:flex-row gap-10 w-full animate-fade-in"
+            className="flex flex-col lg:flex-row items-center gap-10 w-full animate-fade-in"
           >
             <div className="flex-1 lg:w-[465px] w-[auto] max-w-[465px] max-h-[392px] h-[392px]">
               <Image
@@ -72,64 +72,70 @@ const CustomerHero = () => {
             </div>
           </div>
 
-          <button
-            onClick={goToPrevious}
-            className="absolute left-3 top-1/2 cursor-pointer lg:-translate-y-1/2 -translate-y-1/1  bg-white/80 hover:bg-white hover:scale-105 rounded-full p-3 shadow-lg transition-all z-10"
-            aria-label="Testimonio anterior"
-          >
-            <svg
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <path
-                d="M15 18L9 12L15 6"
-                stroke="#1f2937"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
-          </button>
-          <button
-            onClick={goToNext}
-            className="absolute right-4 top-1/2 cursor-pointer lg:-translate-y-1/2 -translate-y-1/1 bg-white/80 hover:bg-white hover:scale-105 rounded-full p-3 shadow-lg transition-all z-10"
-            aria-label="Siguiente testimonio"
-          >
-            <svg
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <path
-                d="M9 18L15 12L9 6"
-                stroke="#1f2937"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
-          </button>
+          {customersData.length > 1 && (
+            <>
+              <button
+                onClick={goToPrevious}
+                className="absolute left-3 top-1/2 cursor-pointer lg:-translate-y-1/2 -translate-y-1/1  bg-white/80 hover:bg-white hover:scale-105 rounded-full p-3 shadow-lg transition-all z-10"
+                aria-label="Testimonio anterior"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M15 18L9 12L15 6"
+                    stroke="#1f2937"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </button>
+              <button
+                onClick={goToNext}
+                className="absolute right-4 top-1/2 cursor-pointer lg:-translate-y-1/2 -translate-y-1/1 bg-white/80 hover:bg-white hover:scale-105 rounded-full p-3 shadow-lg transition-all z-10"
+                aria-label="Siguiente testimonio"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9 18L15 12L9 6"
+                    stroke="#1f2937"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </button>
+            </>
+          )}
         </div>
 
-        <div className="flex justify-center gap-2 mt-6">
-          {customersData.map((_, index) => (
-            <button
-              key={index}
-              onClick={() => goToSlide(index)}
-              className={`h-2 rounded-full transition-all ${
-                index === currentIndex
-                  ? "w-8 bg-blue-500"
-                  : "w-2 bg-gray-300 hover:bg-gray-400"
-              }`}
-              aria-label={`Ir al testimonio ${index + 1}`}
-            />
-          ))}
-        </div>
+        {customersData.length > 1 && (
+          <div className="flex justify-center gap-2 mt-6">
+            {customersData.map((_, index) => (
+              <button
+                key={index}
+                onClick={() => goToSlide(index)}
+                className={`h-2 rounded-full transition-all ${
+                  index === currentIndex
+                    ? "w-8 bg-blue-500"
+                    : "w-2 bg-gray-300 hover:bg-gray-400"
+                }`}
+                aria-label={`Ir al testimonio ${index + 1}`}
+              />
+            ))}
+          </div>
+        )}
       </div>
     </section>
   );

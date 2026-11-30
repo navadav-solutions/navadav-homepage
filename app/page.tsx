@@ -9,6 +9,7 @@ import { stepByStep } from "@/app/data/stepByStep";
 import TitleSection from "@/app/components/TitleSection/TitleSection";
 import MainTitle from "@/app/components/MainTitle/MainTitle";
 import ConversemosButton from "@/app/components/AgendaButton/AgendaButton";
+import CustomerHero from "./components/CustomerHero/CustomerHero";
 
 export default function Home() {
   return (
@@ -25,17 +26,12 @@ export default function Home() {
             <ConversemosButton isVisible />
           </div>
         </div>
-
-        {/*
-        //Temporalmente oculto hasta tener más marcas que mostrar
-        <div className="w-full mx-auto py-8 relative z-10">
-          <BrandList />
-        </div> */}
       </section>
 
       {/* 
       //temporalmente oculto hasta tener más testimonios
-      <CustomerHero /> */}
+      */}
+      <CustomerHero /> 
 
       <section className="w-[80%] mx-auto py-16 text-center flex flex-col justify-center items-center">
         <TitleSection
@@ -126,7 +122,7 @@ export default function Home() {
             date={testimonial.date}
           />
         ))}
-      </section> */}
+      </section> */} 
       <ContactForm />
     </Layout>
   );

@@ -9,7 +9,7 @@ export const footerLinks = [
   },
   {
     title: "Contactanos",
-    link: "#contact-form",
+    link: "/#contact-form",
   },
   {
     title: "Política de privacidad",
@@ -17,17 +17,14 @@ export const footerLinks = [
   },
 ];
 
-export const footerSocialLinks = [
-  {
-    title: "Facebook",
-    link: "https://www.facebook.com/queueunderstop/",
-  },
-  {
-    title: "Instagram",
-    link: "https://www.instagram.com/queueunderstop/",
-  },
+export interface FooterSocialLink {
+  title: string;
+  link: string;
+}
+
+export const footerSocialLinks: FooterSocialLink[] = [
   {
     title: "LinkedIn",
-    link: "https://www.linkedin.com/company/queueunderstop/",
+    link: "https://www.linkedin.com/company/navadav/",
   },
 ];

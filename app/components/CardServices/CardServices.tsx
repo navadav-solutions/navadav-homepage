@@ -1,5 +1,6 @@
 "use client";
 import Image from "next/image";
+import Link from "next/link";
 
 interface ListServices {
   title: string;
@@ -25,11 +26,13 @@ const CardServices = ({ title, imageSrc, listServices }: CardServicesProps) => {
         <ul className="list-disc list-inside list-none w-full text-start mt-[32px] flex flex-col gap-4">
           {listServices.map((service) => (
             <li
-              className=" w-full hover:bg-[#F1F2F9] cursor-pointer "
+              className=" w-full hover:bg-[#F1F2F9] cursor-pointer rounded-lg transition-colors"
               key={service.title}
-              onClick={() => (window.location.href = service.link)}
             >
-              <div className="flex flex-row items-center justify-between gap-2">
+              <Link
+                href={service.link}
+                className="flex flex-row items-center justify-between gap-2 w-full"
+              >
                 <span className="lg:text-[24px] text-[18px] font-[500] text-[#2B2B40] text-start">
                   {service.title}
                 </span>
@@ -48,7 +51,7 @@ const CardServices = ({ title, imageSrc, listServices }: CardServicesProps) => {
                     strokeLinejoin="round"
                   />
                 </svg>
-              </div>
+              </Link>
             </li>
           ))}
         </ul>
