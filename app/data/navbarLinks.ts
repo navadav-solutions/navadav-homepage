@@ -29,8 +29,4 @@ export const navbarLinks = [
     title: "Quienes Somos",
     link: "/about",
   },
-  {
-    title: "Blog",
-    link: "/blog",
-  },
 ];

@@ -171,26 +171,6 @@ const MobileMenuNavbar = ({
                 Quienes Somos
               </button>
             </Link>
-            <Link
-              href="/blog"
-              onClick={handleCloseMenu}
-              className={`transition-all duration-300 ${
-                isAnimating
-                  ? "opacity-100 translate-x-0"
-                  : "opacity-0 translate-x-4"
-              }`}
-              style={{
-                transitionDelay: isAnimating ? "300ms" : "0ms",
-              }}
-            >
-              <button
-                className={`w-full text-left px-4 py-2 rounded-md hover:bg-gray-100 cursor-pointer transition-colors duration-200 ${
-                  pathname === "/blog" ? "text-[#0743D7]" : "text-gray-800"
-                }`}
-              >
-                Blog
-              </button>
-            </Link>
             <div
               className={`border-t border-gray-200 my-4 transition-all duration-300 ${
                 isAnimating ? "opacity-100 scale-x-100" : "opacity-0 scale-x-0"
