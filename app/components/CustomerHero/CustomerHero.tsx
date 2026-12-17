@@ -29,18 +29,18 @@ const CustomerHero = () => {
   return (
     <section className="w-[90%] mx-auto py-8">
       <div className="relative">
-        <div className="flex flex-col lg:flex-row gap-10 w-full bg-[#F1F2F9] mx-auto rounded-[24px] lg:p-[64px] p-[24px] relative overflow-hidden">
+        <div className="flex flex-col lg:flex-row gap-10 w-full bg-[#F1F2F9] mx-auto rounded-[24px] lg:py-[64px] lg:px-[72px] p-[24px] relative overflow-hidden">
           <div
             key={currentCustomer.id}
             className="flex flex-col lg:flex-row items-center gap-10 w-full animate-fade-in"
           >
-            <div className="flex-1 lg:w-[465px] w-[auto] max-w-[465px] max-h-[392px] h-[392px]">
+            <div className="w-full lg:w-[465px] max-w-[465px] h-[240px] sm:h-[320px] lg:h-[392px] shrink-0 bg-white rounded-[53px] p-6 flex items-center justify-center overflow-hidden">
               <Image
                 src={currentCustomer.backgroundImage}
-                alt="Customer Background"
-                width={400}
-                height={400}
-                className="object-cover w-full h-full rounded-[53px]"
+                alt={`${currentCustomer.company} logo`}
+                width={465}
+                height={392}
+                className="object-contain w-full h-full"
               />
             </div>
 
@@ -51,22 +51,22 @@ const CustomerHero = () => {
                   alt="Quote Icon"
                   width={115}
                   height={115}
-                  className="lg:w-[115px] w-[80px] h-[80px] lg:h-auto lg:w-auto"
+                  className="lg:w-[96px] w-[64px] h-auto"
                 />
               </div>
-              <p className="lg:text-[32px] text-[24px] font-[500] lg:w-[80%] w-[100%] text-[#53535B] lg:mb-0 mb-4">
+              <p className="lg:text-[26px] xl:text-[28px] text-[20px] leading-snug font-[500] lg:w-[92%] w-full text-[#53535B] mt-2 mb-6">
                 {currentCustomer.quote}
               </p>
-              <div className="flex items-center justify-start gap-2 mt-auto">
+              <div className="flex flex-wrap items-center justify-start gap-3 mt-auto">
                 <p className="lg:text-[16px] text-[14px] font-[400] text-gray-600">
                   <b>{currentCustomer.author}</b> {currentCustomer.role}
                 </p>
                 <Image
                   src={currentCustomer.companyLogo}
                   alt={`${currentCustomer.company} Badge`}
-                  width={100}
-                  height={100}
-                  className="lg:w-[100px] w-[80px] lg:h-auto lg:w-auto"
+                  width={160}
+                  height={40}
+                  className="h-7 lg:h-8 w-auto object-contain"
                 />
               </div>
             </div>
