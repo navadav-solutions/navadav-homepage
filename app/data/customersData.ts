@@ -14,7 +14,7 @@ export const customersData: CustomerData[] = [
   {
     id: 2,
     quote: "Trabajamos en equipo para sacar adelante la página web de Fibix. El equipo entendió lo que necesitábamos y desarrolló un sitio a la medida, con un gestor de contenidos que hoy nos permite actualizar la página de forma autónoma. Valoramos su acompañamiento y el cuidado con el que llevaron el proyecto hasta el final.",
-    author: "Johana Cuello",
+    author: "Johanna Cuello",
     role: "Gerente de Mercadeo · Grupo Empresarial Arquib",
     company: "Arquib | Fibix",
     companyLogo: getAssetPath("/images/testimonials/ARQUIB_FIBIX-COLOR.png"),
